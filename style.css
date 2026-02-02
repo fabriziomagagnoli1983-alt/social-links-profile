@@ -1,0 +1,97 @@
+:root {
+    /*COLORI*/
+    --verde: hsl(75, 94%, 57%);
+    --bianco: hsl(0, 0%, 100%);
+    --grigio700: hsl(0, 0%, 20%);
+    --grigio800: hsl(0, 0%, 12%);
+    --grigio900: hsl(0, 0%, 8%);
+
+    /*TIPOGRAFIA*/
+    --paragrafo: 14px;
+    --carattere: "Inter", sans-serif;
+    --peso400: 400;
+    --peso600: 600;
+    --peso700: 700;
+
+    /*ANGOLI*/
+    --angolo-card: 20px;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    min-height: 100vh;
+    justify-content: center;
+    align-items: center;
+    background-color: var(--grigio900);
+    font-family: var(--carattere);
+}
+
+h1 {
+    color: var(--bianco);
+    font-weight: var(--peso600);
+    font-size: 24px;
+}
+
+h2 {
+    font-size: 14px;
+    color: var(--verde);
+    font-weight: var(--peso600);
+}
+
+p {
+    color: var(--bianco);
+    font-size: var(--paragrafo);
+}
+
+ul {
+    font-size: var(--paragrafo);
+}
+
+ul li a {
+    color: var(--bianco);
+    text-decoration: none;
+    font-weight: var(--peso600);
+    display: block;
+    background-color: var(--grigio700);
+    padding: 10px 0;
+    border-radius: 10px;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+ul li a:hover {
+    background-color: var(--verde);
+    color: var(--grigio900);
+}
+
+.card {
+    background-color: var(--grigio800);
+    border-radius: var(--angolo-card);
+    padding: 30px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    align-items: center;
+    width: 100%;
+    max-width: 350px;
+}
+
+.iconaTonda {
+    border-radius: 500px;
+    width: 90px;
+}
+
+.lista-social {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    list-style: none;
+    margin-top: 16px;
+    width: 100%;
+}
